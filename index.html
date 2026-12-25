@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>YOS Design — Off Duty</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"></head>
+<body><svg style="position:absolute;width:0;height:0"><symbol id="heart" viewBox="0 0 24 24"><path d="M12 21 3 12C-3 5 6-1 12 6 18-1 27 5 21 12Z"/></symbol><symbol id="bag" viewBox="0 0 24 24"><path d="M4 7H20L21 22H3ZM8 9V6a4 4 0 0 1 8 0v3"/></symbol></svg>
+<section id="top">
+<div id="photos"><img src="cherry.webp" alt="Худи цвета вишни"><img src="gray.webp" alt="Серый образ"><img src="black.webp" alt="Чёрный образ"></div>
+<header><a class="logo" href="#top">yos<sup>®</sup></a><nav><a href="#fit">Примерочная</a><a href="#shop">Каталог</a><a href="#looks">Лукбук</a><a href="#about">О бренде</a></nav>
+<div class="tools"><button onclick="saved()" aria-label="Избранное"><svg><use href="#heart"/></svg><i id="dot"></i></button><button onclick="basket()" aria-label="Корзина"><svg><use href="#bag"/></svg> <span id="count">0</span></button><button class="menu" onclick="panel('<a href=#fit>Примерочная</a><a href=#shop>Каталог</a><a href=#looks>Лукбук</a><a href=#about>О бренде</a>')" aria-label="Меню">☰</button></div></header>
+<div class="copy"><div class="label">YOS DESIGN &nbsp; / &nbsp; CITY COLLECTION</div>
+<h1><span id="title">OFF<br>DUTY</span><svg class="star" viewBox="0 0 160 148"><path d="M15 132Q45 73 107 7L86 141Q65 89 6 43L151 50Q95 76 10 136L47 82"/></svg></h1>
+<a class="cta" href="#fit">Собрать образ</a></div>
+<div class="switch"><span id="num">01 / 03</span><button aria-label="Вишнёвый"><img src="cherry.webp" alt=""></button><button aria-label="Серый"><img src="gray.webp" alt=""></button><button aria-label="Чёрный"><img src="black.webp" alt=""></button></div>
+</section>
+<div class="tape"><div></div></div>
+<main><section id="fit"></section><section id="shop"><h2>SHOP YOS</h2><div id="filters"></div><div class="grid" id="grid"></div></section>
+<section id="looks"><h2>LOOKBOOK</h2><div id="scene"><img id="frame" alt="Образ коллекции"><button id="hot" aria-label="Похожие вещи">+</button><div id="caption"></div></div><div id="tabs"></div></section></main>
+<footer id="about"><div><a class="logo" href="#top">yos<sup>®</sup></a><p>YOS DESIGN — белорусский бренд женской одежды. В основе коллекции свободные костюмы, объёмные худи и джоггеры.</p></div><div><a href="https://yos.by/">yos.by</a><a href="mailto:info@yos.by">info@yos.by</a><a href="tel:+375296116080">+375 29 611-60-80</a></div><small>Дизайн-концепция. Фото товаров и цены из каталога YOS на 24.10.2026. Съёмка лукбука сгенерирована. Размеры условные, заказы не принимаются.</small></footer>
+<dialog id="drawer"><button class="close" aria-label="Закрыть" onclick="drawer.close()">×</button><div id="inside"></div></dialog>
+<script src="app.js"></script><script src="studio.js"></script></body></html>
